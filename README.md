@@ -8,4 +8,3 @@
 [Seam](https://guns.lol/evanderss)
 [blink](https://gaml.bio/evanders)
 
-<img width="640" height="127" alt="image" src="https://github.com/user-attachments/assets/81015a10-411b-4971-966b-c783b3110b31" />
